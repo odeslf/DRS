@@ -1,1 +1,1 @@
-# DRS---Pr-tica-com-livro
+🚀 Práticas e exercícios resolvidos do livro "Desenvolvimento Real de Software". O foco deste repositório é aplicar princípios de Design de Software, TDD, e SOLID através da construção de projetos evolutivos (Analisador de Extratos, Sistema de Vendas, Gerenciador de Documentos).
